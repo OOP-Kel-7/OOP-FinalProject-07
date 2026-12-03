@@ -13,7 +13,7 @@
 
 ---
 
-## 🛠️ Tech Stack & Prasyarat
+## 🛠️ Tech Stack 
 Pastikan laptop masing-masing anggota sudah terinstal perangkat lunak berikut:
 * **Bahasa & JDK:** Java (JDK 17 atau JDK 21)
 * **GUI Framework:** Java Swing
