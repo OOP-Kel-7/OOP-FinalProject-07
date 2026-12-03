@@ -13,8 +13,8 @@
 
 ---
 
-## 🛠️ Tech Stack & Prasyarat
-Pastikan laptop masing-masing anggota sudah terinstal perangkat lunak berikut:
+## 🛠️ Tech Stack 
+Please make sure sudah sesuai requirement yang disepakati di sdd :)
 * **Bahasa & JDK:** Java (JDK 17 atau JDK 21)
 * **GUI Framework:** Java Swing
 * **Database:** PostgreSQL (dikelola melalui pgAdmin 4) + PostgreSQL JDBC Driver
