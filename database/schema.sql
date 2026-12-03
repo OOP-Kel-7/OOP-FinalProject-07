@@ -1,0 +1,2 @@
+-- Tempat menyimpan seluruh query CREATE TABLE (DDL) dan data awal (DML)
+-- Wajib dijalankan di PostgreSQL/MySQL lokal
