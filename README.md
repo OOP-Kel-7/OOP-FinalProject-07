@@ -1,7 +1,7 @@
 # OOP-FinalProject-07
 
 > **Final Project Object-Oriented Programming (Java Desktop Application)**  
-> *(Isi bagian ini dengan 1–2 kalimat deskripsi singkat aplikasi dan masalah yang diselesaikan setelah SDD final).*
+> *(description).*
 
 ---
 
